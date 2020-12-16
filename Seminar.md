@@ -1,6 +1,7 @@
 ### Time
 Every second Wednesday, from 12.00 to 13.30 (alternating with the EC group's JF)
-See schedule below.
+
+See schedule below for upcoming dates.
 
 ### Place
 Zoom meeting:
