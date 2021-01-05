@@ -23,6 +23,7 @@ Date|Topic|Speaker|Notes
 ### Topic backlog
 - Testing the Generalization Power of Neural Network Models Across NLI Benchmarks: https://www.aclweb.org/anthology/W19-4810.pdf
 - Hy-NLI: a Hybrid system for Natural Language Inference: https://www.aclweb.org/anthology/2020.coling-main.459/
+- Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data https://www.aclweb.org/anthology/2020.acl-main.463.pdf
 
 ### Contact
 
