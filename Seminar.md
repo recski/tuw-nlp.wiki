@@ -8,14 +8,14 @@ Zoom meeting:
 [https://tuwien.zoom.us/j/99285741154?pwd=K0RVMUhjZVJXbC8zb0VZZkl0SVVFQT09](https://tuwien.zoom.us/j/99285741154?pwd=K0RVMUhjZVJXbC8zb0VZZkl0SVVFQT09)
 
 ### Format
-Usually 45 minutes of presentation and 45 minutes of discussion
+45 minutes of presentation and 45 minutes of discussion
 
 ### Schedule
 
 Date|Topic|Speaker|Notes
 ----|-----|-------|-----
-01/20/2021|||
-02/03/2021|||
+01/20/2021|[Lexical grammar induction for surface realization](https://www.aclweb.org/anthology/2020.msr-1.2/)|Gabor Recski|
+02/03/2021|[Testing the Generalization Power of Neural Network Models Across NLI Benchmarks](https://www.aclweb.org/anthology/W19-4810.pdf)|Adam Kovacs|
 02/17/2021|||
 03/03/2021|||
 03/17/2021|||
@@ -23,3 +23,4 @@ Date|Topic|Speaker|Notes
 ### Contact
 
 gabor.recski at tuwien ac at 
+
