@@ -15,10 +15,16 @@ Zoom meeting:
 Date|Topic|Speaker|Notes
 ----|-----|-------|-----
 01/20/2021|[Lexical grammar induction for surface realization](https://www.aclweb.org/anthology/2020.msr-1.2/)|Gabor Recski|
-02/03/2021|[Testing the Generalization Power of Neural Network Models Across NLI Benchmarks](https://www.aclweb.org/anthology/W19-4810.pdf)|Adam Kovacs|
+02/03/2021|[Testing the Generalization Power of Neural Network Models Across NLI Benchmarks](https://www.aclweb.org/anthology/W19-4810.pdf)|[Adam Kovacs](https://informatics.tuwien.ac.at/people/adam-kovacs)|
 02/17/2021|||
 03/03/2021|||
 03/17/2021|||
+03/31/2021|tba|[Anna Marakasova](https://informatics.tuwien.ac.at/people/anna-marakasova)|
+04/14/2021|||
+04/28/2021|||
+05/12/2021|||
+05/26/2021|||
+06/09/2021|||
 
 ### Contact
 
