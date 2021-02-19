@@ -17,7 +17,7 @@ Date|Topic|Speaker|Notes
 01/20/2021|[Lexical grammar induction for surface realization](https://www.aclweb.org/anthology/2020.msr-1.2/)|Gabor Recski|
 02/03/2021|[Testing the generalization power of neural network models across NLI benchmarks](https://www.aclweb.org/anthology/W19-4810.pdf)|[Adam Kovacs](https://informatics.tuwien.ac.at/people/adam-kovacs)|
 02/17/2021|[Using adaptive knowledge graphs in neural dialogue generation](https://github.com/Mrpatekful/dialogue-graph/blob/main/thesis.pdf) |[Patrik Purgai](https://www.linkedin.com/in/patrik-purgai-7b9044164/?originalSubdomain=hu)|
-03/03/2021|Semantic search in the BRISE project|[Tobias Fink](https://informatics.tuwien.ac.at/people/tobias-fink)|
+03/03/2021|[[Semantic search in the BRISE project]]|[Tobias Fink](https://informatics.tuwien.ac.at/people/tobias-fink)|
 03/17/2021|Explainability in NLP|tba|
 03/31/2021|tba|[Anna Marakasova](https://informatics.tuwien.ac.at/people/anna-marakasova)|
 04/14/2021|||
