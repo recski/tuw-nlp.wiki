@@ -24,7 +24,7 @@ Date|Topic|Speaker|Notes
 04/28/2021|||
 05/12/2021|||
 05/26/2021|||
-06/09/2021|||
+06/09/2021|tba|[Sophia Althammer](https://informatics.tuwien.ac.at/people/sophia-althammer)|
 
 ### Contact
 
