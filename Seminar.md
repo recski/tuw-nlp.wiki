@@ -18,9 +18,9 @@ Date|Topic|Speaker|Notes
 02/03/2021|[Testing the generalization power of neural network models across NLI benchmarks](https://www.aclweb.org/anthology/W19-4810.pdf)|[Adam Kovacs](https://informatics.tuwien.ac.at/people/adam-kovacs)|
 02/17/2021|[Using adaptive knowledge graphs in neural dialogue generation](https://github.com/Mrpatekful/dialogue-graph/blob/main/thesis.pdf) |[Patrik Purgai](https://www.linkedin.com/in/patrik-purgai-7b9044164/?originalSubdomain=hu)|
 03/03/2021|[Semantic search in the BRISE project](https://github.com/recski/tuw-nlp/wiki/2021_03_03)|[Tobias Fink](https://informatics.tuwien.ac.at/people/tobias-fink)|
-03/17/2021|Explainability in NLP|tba|
+03/17/2021|Explainability in NLP I.|Benedikt Häcker|
 03/31/2021|tba|[Anna Marakasova](https://informatics.tuwien.ac.at/people/anna-marakasova)|
-04/14/2021|||
+04/14/2021|Explainability in NLP II.|Adam Kovacs|
 04/28/2021|||
 05/12/2021|||
 05/26/2021|||
