@@ -1,5 +1,3 @@
-# Using the institute servers
-
 **Please read this document carefully before using the institute servers for the first time**
 
 ## Linux
