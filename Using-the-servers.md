@@ -1,36 +1,36 @@
 **Please read this document carefully before using the institute servers for the first time, at least the part on [Monitoring](https://github.com/recski/tuw-nlp/wiki/Using-the-servers#monitoring-and-nice).**
 
-## Linux
+### Linux
 
 The institute servers are running Ubuntu Linux. Using them requires at least a basic knowledge of the Linux command-line environment.
 There are many introductory materials online, [this one](https://learncodethehardway.org/unix/bash_cheat_sheet.pdf) covers the absolute basics.
 
-## Monitoring and `nice`
+### Monitoring and `nice`
 
 All computing resources (CPU, RAM, I/O, disk space, etc.) are shared with other users and
 **it is your responsibility to make sure that you do not disrupt other users' work**. The `htop` tool makes it easy to track CPU and memory use, the `du` tool can help in analyzing disk usage. If you need to use many CPUs at once, always use the [nice](https://en.wikipedia.org/wiki/Nice_(Unix)) command to launch your processes. If you're doing something I/O intensive, you should also use [ionice](https://linux.die.net/man/1/ionice). Always keep an eye on the overall CPU and memory use of the server so that you know immediately if there is trouble.
 
-## Setting up your environment
+### Setting up your environment
 
-### Python
+#### Python
 You should avoid using the default python environment (you cannot install packages into it anyway). Virtual environment managers will let you create a Python environment for each project where you can install packages. We recommend `conda`, you can get an easy-to-use minimal version [here](https://docs.conda.io/en/latest/miniconda.html).
 
-### Other
-If you require other packages, usually you should find a way to install it *locally*, i.e. without sudo
+#### Other
+If you require other packages, usually you should find a way to install it *locally*, since on the servers only administrators have [sudo](https://en.wikipedia.org/wiki/Sudo) privileges. Some tools offer explicit instructions for this, others make pre-compiled binaries available, and for open-source software you can always compile them yourself.
 
 
-## Useful tools
+### Useful tools
 
-### Tmux
+#### Tmux
 
 By default your processes are tied to the SSH connection you are using to access the servers, so e.g. an internet fallout can cause them to stop. You can avoid this by using a terminal multiplexer, we recommend [tmux](https://tmux.github.io/).
 
-### Editors
+#### Editors
 
 We recommend using terminal-based editors and developing your code on the servers. Some of us use `vim`, here's an [online interactive tutorial](http://www.openvim.com/). You can also launch a terminal-based tutorial by running `vimtutor`.
 
 
-### Jupyter
+#### Jupyter
 
 If you want to use jupyter on the server, you can use port forwarding to access it from the browser on your computer.
 First, start jupyter on the server with the following command (if the port is in use, choose another one):
