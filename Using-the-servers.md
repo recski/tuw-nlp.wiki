@@ -1,4 +1,4 @@
-**Please read this document carefully before using the institute servers for the first time**
+**Please read this document carefully before using the institute servers for the first time, at least the part on [Monitoring](monitoring-and-nice)**
 
 ## Linux
 
