@@ -8,7 +8,7 @@ There are many introductory materials online, [this one](https://learncodethehar
 ## Monitoring and `nice`
 
 All computing resources (CPU, RAM, I/O, disk space, etc.) are shared with other users and
-**it is your responsibility to make sure that you do not disrupt other users' work by monitoring the resources used**. The `htop` tool makes it easy to track CPU and memory use, the `du` tool can help analyzing disk usage. If you need to use many CPUs at once, always use the [nice](https://en.wikipedia.org/wiki/Nice_(Unix)) command to launch your processes. If you're doing something I/O intensive, you should also use [ionice](https://linux.die.net/man/1/ionice). Always keep an eye on the overall CPU and memory use of the server so that you know immediately if there is trouble.
+**it is your responsibility to make sure that you do not disrupt other users' work by monitoring the resources used**. The `htop` tool makes it easy to track CPU and memory use, the `du` tool can help in analyzing disk usage. If you need to use many CPUs at once, always use the [nice](https://en.wikipedia.org/wiki/Nice_(Unix)) command to launch your processes. If you're doing something I/O intensive, you should also use [ionice](https://linux.die.net/man/1/ionice). Always keep an eye on the overall CPU and memory use of the server so that you know immediately if there is trouble.
 
 ## Setting up your environment
 
