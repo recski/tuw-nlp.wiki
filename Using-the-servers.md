@@ -27,7 +27,7 @@ By default your processes are tied to the SSH connection you are using to access
 
 #### Editors
 
-We recommend using terminal-based editors and developing your code on the servers. Some of us use `vim`, here's an [online interactive tutorial](http://www.openvim.com/). You can also launch a terminal-based tutorial by running `vimtutor`.
+We recommend using terminal-based editors and developing your code on the servers. Some of us use `vim`, here's an [online interactive tutorial](http://www.openvim.com/). You can also launch a terminal-based tutorial by running `vimtutor`. Some of us also prefer using VS Code (https://code.visualstudio.com/) as an IDE for python development. The best thing about VS code is that it can be connected to any remote server via ssh, so it is possible to code remotely directly in it.
 
 
 #### Jupyter
@@ -57,10 +57,14 @@ Now you can acccess your jupyter server on localhost:8088. If you're using a new
 http://0.0.0.0:8088/?token=<some long token>
 ```
 
-Take care to stop jupyter when you're done using it, to save resources.
+Take care to stop jupyter when you're done using it, to save resources. It is also possible to use [JupyterLab](https://jupyterlab.readthedocs.io/en/stable/) instead of Jupyter Notebook. Handling it is essentially the same, but it has more IDE capabilities.
 
 See also:
 - [Jupyter themes](https://github.com/dunovank/jupyter-themes)
 - [Jupyter VIM plugin](https://github.com/lambdalisue/jupyter-vim-binding)
 
+#### Docker
+If you would like to run anything that requires sudo privileges it is advised to run it in a docker container instead (you can run your app in a docker container that uses Ubuntu, there you can install everything with sudo). If you would like to run docker on a server without sudo privileges, you need to install a rootless version. See more here: https://docs.docker.com/engine/security/rootless/
 
+#### Windows
+If you use Windows as your main OS, you can still install VS Code and access the remote servers the same way than in Linux. For terminal, don't use Windows' built-in cmd, install Git Bash instead(https://git-scm.com/downloads). You can also install a [Windows Subsystem](https://docs.microsoft.com/en-us/windows/wsl/install-win10) under Windows to have access to a fully functioning Linux kernel(if you don't want to install Ubuntu in dual boot).
