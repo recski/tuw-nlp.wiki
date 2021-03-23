@@ -1,4 +1,4 @@
-**Please read this document carefully before using the institute servers for the first time, at least the part on [Monitoring](https://github.com/recski/tuw-nlp/wiki/Using-the-servers#monitoring-and-nice)**
+**Please read this document carefully before using the institute servers for the first time, at least the part on [Monitoring].(https://github.com/recski/tuw-nlp/wiki/Using-the-servers#monitoring-and-nice)**
 
 ## Linux
 
