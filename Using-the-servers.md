@@ -27,8 +27,13 @@ By default your processes are tied to the SSH connection you are using to access
 
 #### Editors
 
-Some of us recommend using terminal-based editors and developing your code on the servers. For this we recommend `vim`, here's an [online interactive tutorial](http://www.openvim.com/), but you can also launch a terminal-based tutorial by running `vimtutor`. Some of us prefer using VS Code (https://code.visualstudio.com/) as an IDE for python development. The best thing about VS code is that it can be connected to any remote server via ssh, so it is possible to code remotely directly in it. Windows users should also check out [this section]()
+Some of us recommend using terminal-based editors and developing your code on the servers. For this we recommend `vim`, here's an [online interactive tutorial](http://www.openvim.com/), but you can also launch a terminal-based tutorial by running `vimtutor`. Some of us prefer using VS Code (https://code.visualstudio.com/) as an IDE for python development. The best thing about VS code is that it can be connected to any remote server via ssh, so it is possible to code remotely directly in it. Windows users should also check out [this section](https://github.com/recski/tuw-nlp/wiki/Using-the-servers#tools-for-windows-users)
 
+#### Docker
+If you would like to run anything that requires sudo privileges it is advised to run it in a docker container instead (you can run your app in a docker container that uses Ubuntu, there you can install everything with sudo). If you would like to run docker on a server without sudo privileges, you need to install a rootless version. See more here: https://docs.docker.com/engine/security/rootless/
+
+#### Tools for Windows users
+If you use Windows as your main OS, you can still install VS Code and access remote servers the same way as in Linux. For terminal commands, don't use Windows' built-in cmd, install [Git Bash](https://git-scm.com/downloads) instead. You can also install a [Windows Subsystem](https://docs.microsoft.com/en-us/windows/wsl/install-win10) under Windows to have access to a fully functioning Linux kernel (if you don't want to install Ubuntu alongside Windows to create a dual boot system).
 
 #### Jupyter
 
@@ -63,8 +68,4 @@ See also:
 - [Jupyter themes](https://github.com/dunovank/jupyter-themes)
 - [Jupyter VIM plugin](https://github.com/lambdalisue/jupyter-vim-binding)
 
-#### Docker
-If you would like to run anything that requires sudo privileges it is advised to run it in a docker container instead (you can run your app in a docker container that uses Ubuntu, there you can install everything with sudo). If you would like to run docker on a server without sudo privileges, you need to install a rootless version. See more here: https://docs.docker.com/engine/security/rootless/
 
-#### Tools for Windows users
-If you use Windows as your main OS, you can still install VS Code and access remote servers the same way as in Linux. For terminal commands, don't use Windows' built-in cmd, install [Git Bash](https://git-scm.com/downloads) instead. You can also install a [Windows Subsystem](https://docs.microsoft.com/en-us/windows/wsl/install-win10) under Windows to have access to a fully functioning Linux kernel (if you don't want to install Ubuntu alongside Windows to create a dual boot system).
