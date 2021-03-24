@@ -16,7 +16,7 @@ All computing resources (CPU, RAM, I/O, disk space, etc.) are shared with other 
 You should avoid using the default python environment (you cannot install packages into it anyway). Virtual environment managers will let you create a Python environment for each project where you can install packages. We recommend `conda`, you can get an easy-to-use minimal version [here](https://docs.conda.io/en/latest/miniconda.html).
 
 #### Other
-If you require other packages, usually you should find a way to install it *locally*, since on the servers only administrators have [sudo](https://en.wikipedia.org/wiki/Sudo) privileges. Some tools offer explicit instructions for this, others make pre-compiled binaries available, and for open-source software you can always compile them yourself.
+If you require other packages, usually you should find a way to install it *locally*, since on the servers only administrators have [sudo](https://en.wikipedia.org/wiki/Sudo) privileges. Some tools offer explicit instructions for this, others make pre-compiled binaries available, and for open-source software you can always compile them yourself. See also the [section on docker](https://github.com/recski/tuw-nlp/wiki/Using-the-servers#docker).
 
 
 ### Useful tools
