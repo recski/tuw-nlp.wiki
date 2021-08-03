@@ -1,0 +1,24 @@
+# Useful linux tools
+
+- [autojump](https://github.com/wting/autojump)
+  - instead of aliases
+- [fuzzy finder](https://github.com/junegunn/fzf)
+  - Ctrl+R shows more results
+- [git bash prompt](https://github.com/magicmonty/bash-git-prompt)
+  - info about branch status in command line
+- [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh)
+  - easy plugin install for zsh
+  - useful plugins
+    - autojump
+    - fzf
+    - [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)
+    - alias-finder
+    - aliases
+- [Terminator](https://terminator-gtk3.readthedocs.io/en/latest/gettingstarted.html)
+  - terminal with multiple tabs
+  - drag & drop
+  - simultaneous typing
+  - keyboard shortcuts
+- [Shutter](https://shutter-project.org/)
+  - capture & edit
+  - `sudo snap install shutter`
