@@ -16,6 +16,8 @@ Here's an example of things gone wrong:
 
 [[media/htop_ex.png|alt=htop-example]]
 
+At the bottom you can see that all of the server's RAM is in use, which is never good (most likely some applications are already running out of RAM and slowing down to the point of being unusable), and the system load (187) is more than 3 times the number of CPUs (56) , which means there is a 3x mismatch between the demand for CPU by applications and the actual resources available. See [here](https://www.deonsworld.co.za/2012/12/20/understanding-and-using-htop-monitor-system-resources/) for a detailed explanation of `htop`.
+
 ### Setting up your environment
 
 #### Python
